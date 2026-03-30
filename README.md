@@ -1,6 +1,6 @@
 # C to x86-64 Assembly
 
-Read assembly by compiling any C code into x86-64 asm using a Docker Debian image — both optimized and unoptimized versions side by side.
+Read assembly by compiling any C code into x86-64 asm using a Docker Debian image, both optimized and unoptimized versions.
 
 ## Usage
 
